@@ -1,4 +1,4 @@
-# 🚀 MiniFramework — Documentación Oficial
+# 🚀 Flexy MiniFramework Frontend — Documentación Oficial
 
 > Un framework frontend reactivo, ligero y moderno construido desde cero con Signals.
 
@@ -23,7 +23,7 @@
 
 ## 1. Visión General
 
-**MiniFramework** es un framework frontend minimalista inspirado en las mejores ideas de React, Vue y SolidJS, pero construido desde cero con un sistema de reactividad basado en **Signals**.
+**Flexy** es un framework frontend minimalista inspirado en las mejores ideas de React, Vue y SolidJS, pero construido desde cero con un sistema de reactividad basado en **Signals**.
 
 ### ✨ Características Principales
 
