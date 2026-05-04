@@ -1,4 +1,4 @@
-# 🚀 MiniFramework — Documentación Oficial
+# 🚀 Flexy MiniFramework Frontend — Documentación Oficial
 
 > Un framework frontend reactivo, ligero y moderno construido desde cero con Signals.
 
