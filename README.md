@@ -23,7 +23,7 @@
 
 ## 1. Visión General
 
-**MiniFramework** es un framework frontend minimalista inspirado en las mejores ideas de React, Vue y SolidJS, pero construido desde cero con un sistema de reactividad basado en **Signals**.
+**Flexy** es un framework frontend minimalista inspirado en las mejores ideas de React, Vue y SolidJS, pero construido desde cero con un sistema de reactividad basado en **Signals**.
 
 ### ✨ Características Principales
 
